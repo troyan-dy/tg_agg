@@ -1,5 +1,7 @@
 # TG RSS Aggregator Bot
 
+[![CI](https://github.com/troyan-dy/tg_agg/actions/workflows/ci.yml/badge.svg)](https://github.com/troyan-dy/tg_agg/actions/workflows/ci.yml)
+
 Бот ведёт **несколько** Telegram-каналов на автопилоте. Для каждого канала —
 **своя** RSS-лента, **свой** тон постов и **своё** расписание публикаций.
 Для каждого канала по его расписанию бот:
@@ -45,6 +47,7 @@
 
 ## Стек
 
+- `Python 3.14` + `uv` — рантайм и управление зависимостями
 - `aiogram 3` — Telegram-бот, управление через reply-клавиатуру
 - `feedparser` — разбор RSS/Atom
 - `openai` SDK → **DeepSeek** (OpenAI-совместимый API) — отбор и генерация

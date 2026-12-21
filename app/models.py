@@ -45,8 +45,7 @@ class Channel(Base):
     run_hours: Mapped[str] = mapped_column(String(_RUN_HOURS_LEN), default="9,13,18")
     enabled: Mapped[bool] = mapped_column(Boolean, default=True)
     # When True, only entries carrying an image or video are published; text-only
-    # entries are skipped. server_default keeps existing rows valid after the
-    # manual ALTER (no Alembic — see CLAUDE.md).
+    # entries are skipped. server_default keeps existing rows valid on migration.
     require_media: Mapped[bool] = mapped_column(
         Boolean, default=False, server_default="false"
     )
