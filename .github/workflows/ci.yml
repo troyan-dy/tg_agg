@@ -19,7 +19,7 @@ jobs:
 
       # setup-uv с v8 не публикует плавающий мажорный тег — пиним точную версию.
       - name: Install uv
-        uses: astral-sh/setup-uv@v10.3.2
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           python-version: "3.14"
           enable-cache: true
